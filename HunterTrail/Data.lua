@@ -128,7 +128,8 @@ ns.tabs = {
     "-When they bunch up, Multi-Shot gets a lot of value.",
     "-Treat your pet as extra damage: send it at its own mob, or let it clean up weak ones while you keep the ranged one at a distance.",
     "",
-    "-Summon Hawk got buffed in Blizzard's Nov 10 hotfix: the Hawk's melee hits about 80% harder, and Summon Hawk now costs 11% of base mana, the same as Arcane Shot. The older tip to skip it for Arcane Shot came before this change.",
+    "-Summon Hawk, Nov 10 hotfix: the Hawk's melee hits about 80% harder, and Summon Hawk costs 11% of base mana, the same as Arcane Shot. The older tip to skip it for Arcane Shot came before this change.",
+    "-Summon Hawk, Nov 25 hotfix: Hawks go after the target you summon them on even with your pet set to Passive, and an idle Hawk jumps on your current target. Dismiss Pet sends them away too, or right-click their icon under your portrait. Their crit chance was about 5% too low and is now fixed.",
   }},
 
   { name = "Consumables", lines = {
@@ -227,6 +228,9 @@ ns.tabs = {
   }},
 
   { name = "Change Log", lines = {
+    "#2.16.0",
+    "-Gameplay and Rotation: Summon Hawk notes for Blizzard's Nov 25 hotfix (Passive, targeting, dismissing, crit fix).",
+    "",
     "#2.15.0",
     "-Gameplay and Rotation: Summon Hawk note updated for Blizzard's Nov 10 hotfix.",
     "",
@@ -259,7 +263,7 @@ ns.tabs = {
     "-ForeverDB, WoW Forever Codex and UrGameTips: class quests.",
     "-Chaos Boost: dungeon level ranges.",
     "-Warcraft Tavern: Camp Tent and camping rules.",
-    "-Blizzard: WoW Forever hotfix notes.",
+    "-Blizzard: WoW Forever hotfix notes (Nov 10 and Nov 25).",
   }},
 
 }
