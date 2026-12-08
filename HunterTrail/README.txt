@@ -37,4 +37,4 @@ HunterTrail is written in its own words. These sites were used as references:
 - ForeverDB, WoW Forever Codex and UrGameTips: class quests
 - Chaos Boost: dungeon level ranges
 - Warcraft Tavern: Camp Tent and camping rules
-- Blizzard: WoW Forever hotfix notes (Nov 10 and Nov 25)
+- Blizzard: WoW Forever hotfix notes (Nov 10, Nov 25, Dec 1 and Dec 4)

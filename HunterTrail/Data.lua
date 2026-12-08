@@ -73,6 +73,7 @@ ns.tabs = {
       "-Artisan: the quest Triage.",
       "-Skill 20: First Aid Kit, which adds Stamina for you and anyone sitting nearby.",
       "-New in Forever: healing potions (Minor through Major) and curatives (anti-venoms, poultices, tourniquets) are First Aid crafts.",
+      "-Dec 1 hotfix: bandages and healing potions now heal 25% more.",
       "-Blueprints teach Toxin Study at 140 and the Plague Doctor's Laboratory at 300.",
       "",
       "#First Aid: totals, 1-300",
@@ -130,10 +131,18 @@ ns.tabs = {
     "",
     "-Summon Hawk, Nov 10 hotfix: the Hawk's melee hits about 80% harder, and Summon Hawk costs 11% of base mana, the same as Arcane Shot. The older tip to skip it for Arcane Shot came before this change.",
     "-Summon Hawk, Nov 25 hotfix: Hawks go after the target you summon them on even with your pet set to Passive, and an idle Hawk jumps on your current target. Dismiss Pet sends them away too, or right-click their icon under your portrait. Their crit chance was about 5% too low and is now fixed.",
+    "-Summon Hawk, Dec 4 hotfix: Hawk damage is about 25% lower. Blizzard says an earlier fix had boosted pet damage by mistake, and this takes it back.",
+    "",
+    "#Dec 4 hunter tuning",
+    "Blizzard lowered damage for every hunter spec. The rotation above doesn't change.",
+    "-Arcane Shot: about 30% less damage at every rank.",
+    "-Hunter's Mark: 90 ranged attack power at max rank, down from 143. Lower ranks drop by the same share.",
+    "-Volley: now on a 30 second cooldown.",
   }},
 
   { name = "Consumables", lines = {
     "Optional, but they speed leveling up.",
+    "Dec 1 hotfix: food, bandages and healing potions now heal 25% more, and drinks give back 25% more mana.",
     "",
     "#Food with an experience bonus (new in Forever)",
     "Most food adds 5% experience, so the cheapest kinds work fine, even low-level ones:",
@@ -170,6 +179,7 @@ ns.tabs = {
       "-For leveling, Track Beasts and Track Humanoids are the only tracking spells worth buying.",
       "-Hold some gold back for 60. That's your most expensive trainer visit.",
       "-Always buy Feign Death and Lacerate at 30, Aspect of the Pack and Volley at 40, and Tranquilizing Shot at 60.",
+      "-Since Dec 4, Volley has a 30 second cooldown.",
       "Your next visit shows in green.",
     },
     "training",
@@ -184,7 +194,7 @@ ns.tabs = {
   { name = "Stat Priority", lines = {
     "-Agility: your best stat. It adds damage for you and your pet.",
     "-Attack Power: helps you and your pet too, but gives no crit, so it comes after Agility unless the gap is big.",
-    "-Stamina: extra health for you and your pet, so you can take bigger pulls.",
+    "-Stamina: extra health for you and your pet, so you can take bigger pulls. Since the Dec 1 hotfix, each point above 20 gives 15 health instead of 10.",
     "-Spirit: strong after Bestial Discipline. Before that, it only means less time eating and drinking.",
     "-Intellect: more mana and quicker weapon skill-ups. Useful in long fights.",
     "-Crit and Hit: hard to find early, so plain stats usually win. 5% hit stops all misses on same-level mobs, but you can't get that much early.",
@@ -228,6 +238,11 @@ ns.tabs = {
   }},
 
   { name = "Change Log", lines = {
+    "#2.17.0",
+    "-Gameplay and Rotation: Summon Hawk note for Blizzard's Dec 4 hotfix, plus a Dec 4 hunter tuning section (Arcane Shot, Hunter's Mark, Volley).",
+    "-Stat Priority: Stamina now gives 15 health per point above 20 (Dec 1).",
+    "-Consumables, First Aid and Pets: Dec 1 healing and mana changes, and Volley's new cooldown.",
+    "",
     "#2.16.0",
     "-Gameplay and Rotation: Summon Hawk notes for Blizzard's Nov 25 hotfix (Passive, targeting, dismissing, crit fix).",
     "",
@@ -263,7 +278,7 @@ ns.tabs = {
     "-ForeverDB, WoW Forever Codex and UrGameTips: class quests.",
     "-Chaos Boost: dungeon level ranges.",
     "-Warcraft Tavern: Camp Tent and camping rules.",
-    "-Blizzard: WoW Forever hotfix notes (Nov 10 and Nov 25).",
+    "-Blizzard: WoW Forever hotfix notes (Nov 10, Nov 25, Dec 1 and Dec 4).",
   }},
 
 }
